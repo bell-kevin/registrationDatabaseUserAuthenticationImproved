@@ -20,7 +20,7 @@
     "react-native-web": "0.22.0-rc.1"
   },
   "devDependencies": {
-    "@babel/core": "^8.1.7"
+    "@babel/core": "^8.1.8"
   },
   "overrides": {
     "semver": "^7.5.4",
