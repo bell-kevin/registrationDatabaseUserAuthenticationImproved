@@ -20,7 +20,7 @@
     "react-native-web": "0.22.0"
   },
   "devDependencies": {
-    "@babel/core": "^8.1.8",
+    "@babel/core": "^8.1.9",
     "babel-preset-expo": "~59.0.4"
   },
   "overrides": {
